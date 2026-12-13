@@ -1,0 +1,10 @@
+{
+  "name": "lu-enchantee",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Lu Enchantée — каталог дизайнерской бижутерии (статический сайт)",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node server.js"
+  }
+}
