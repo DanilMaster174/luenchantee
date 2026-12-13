@@ -4,9 +4,10 @@
    ============================================================ */
 
 /* Главный экран */
-.hero { position: relative; min-height: 85vh; display: flex; align-items: center; padding: 240px 0 100px; text-align: center; overflow: hidden; background: url('https://images.unsplash.com/photo-1515562141207-74388fbfddf0?q=80&w=1920&auto=format&fit=crop') center/cover fixed; }
-.hero::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(252,251,250,0.86) 0%, rgba(252,251,250,0.72) 45%, rgba(252,251,250,0.94) 100%); }
-.hero .container { position: relative; z-index: 1; }
+.hero { position: relative; min-height: 85vh; display: flex; align-items: center; padding: 240px 0 100px; text-align: center; overflow: hidden; }
+.hero-bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: center; z-index: 0; }
+.hero::before { content: ""; position: absolute; inset: 0; z-index: 1; background: linear-gradient(180deg, rgba(252,251,250,0.9) 0%, rgba(252,251,250,0.7) 45%, rgba(252,251,250,0.95) 100%); }
+.hero .container { position: relative; z-index: 2; }
 .hero h1 { font-size: clamp(3.2rem, 10vw, 8rem); font-weight: 300; line-height: 0.95; margin-bottom: 24px; text-shadow: 0 10px 30px rgba(201,168,106,0.15); }
 .hero h1 em { font-style: italic; color: var(--gold); }
 .hero p { max-width: 680px; margin: 0 auto 36px; color: var(--ink); font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.4rem; }
@@ -19,6 +20,18 @@
 .feature-item:hover svg { transform: translateY(-5px) scale(1.1); }
 .feature-item h3 { font-family: 'Jost', sans-serif; font-size: 0.95rem; font-weight: 500; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 8px; }
 .feature-item p { font-size: 0.85rem; color: var(--muted); }
+
+/* Фоновое изображение секции «Почему выбирают» */
+.why-section { position: relative; padding: 80px 0; background: none; overflow: hidden; }
+.why-section::before { content: ""; position: absolute; inset: 0; background: url('/images/bg/why-1600.webp') center/cover; opacity: 0.14; z-index: 0; }
+.why-section .container { position: relative; z-index: 1; }
+
+/* Люксовый баннер-цитата */
+.brand-quote { position: relative; padding: 150px 0; text-align: center; color: #fff; overflow: hidden; background: url('/images/bg/quote-1920.webp') center/cover; }
+.brand-quote::before { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(26,24,23,0.74) 0%, rgba(26,24,23,0.42) 50%, rgba(26,24,23,0.74) 100%); }
+.brand-quote .container { position: relative; z-index: 1; }
+.brand-quote-text { font-family: 'Cormorant Garamond', serif; font-style: italic; font-weight: 400; font-size: clamp(2rem, 5vw, 3.6rem); line-height: 1.2; max-width: 920px; margin: 0 auto 20px; }
+.brand-quote-sub { font-size: 0.72rem; letter-spacing: 0.3em; text-transform: uppercase; color: var(--gold); }
 
 /* Каталог */
 .catalog-section { padding: 100px 0 120px; background: var(--bg); }
@@ -120,7 +133,7 @@ details[open] summary::after { content: "−"; }
 /* О бренде */
 .about-section { padding: 140px 0; background: var(--bg); position: relative; }
 .about-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 80px; align-items: center; }
-.about-img { aspect-ratio: 4/5; background: url('https://images.unsplash.com/photo-1611591437281-460bfbe1220a?q=80&w=1000&auto=format&fit=crop') center/cover; box-shadow: 24px 24px 0 rgba(201,168,106,0.18); transition: transform 0.4s; }
+.about-img { aspect-ratio: 4/5; background: url('/images/bg/about-1000.webp') center/cover; box-shadow: 24px 24px 0 rgba(201,168,106,0.18); transition: transform 0.4s; }
 .about-img:hover { transform: translate(-10px, -10px); box-shadow: 34px 34px 0 rgba(201,168,106,0.18); }
 .about-text h2 { font-size: clamp(2.5rem, 4vw, 3.5rem); margin-bottom: 24px; }
 .about-text p { color: var(--muted); margin-bottom: 20px; font-size: 1.05rem; }
@@ -256,7 +269,8 @@ details[open] summary::after { content: "−"; }
 .modal-blog p { margin-bottom: 15px; line-height: 1.8; }
 
 /* Прочее */
-.to-top { position: fixed; bottom: 30px; left: 30px; width: 48px; height: 48px; border-radius: 50%; background: var(--surface); border: 1px solid var(--line); cursor: pointer; box-shadow: 0 4px 15px rgba(0,0,0,0.1); opacity: 0; pointer-events: none; transition: 0.3s; z-index: 998; font-size: 1.1rem; color: var(--ink); display: flex; align-items: center; justify-content: center; font-weight: bold; }
+.to-top { position: fixed; bottom: 30px; left: 30px; width: 48px; height: 48px; border-radius: 50%; background: var(--surface); border: 1px solid var(--line); cursor: pointer; box-shadow: 0 4px 15px rgba(0,0,0,0.1); opacity: 0; pointer-events: none; transition: 0.3s; z-index: 998; color: var(--ink); display: flex; align-items: center; justify-content: center; }
+.to-top svg { width: 22px; height: 22px; fill: currentColor; }
 .to-top.visible { opacity: 1; pointer-events: auto; }
 .to-top:hover { background: var(--gold); color: #fff; border-color: var(--gold); transform: translateY(-5px); box-shadow: 0 10px 20px rgba(201,168,106,0.4); }
 .scroll-progress { position: fixed; top: 0; left: 0; height: 3px; background: linear-gradient(to right, var(--gold), var(--gold-dark)); width: 0%; z-index: 9999; transition: width 0.1s; }
@@ -276,7 +290,6 @@ details[open] summary::after { content: "−"; }
   .modal-main-img { max-height: 400px; }
   .modal-info { padding: 30px; max-height: none; }
   .contacts-grid { grid-template-columns: 1fr; gap: 40px; }
-  .hero { background-attachment: scroll; }
 }
 @media (max-width: 768px) {
   .hero { padding: 180px 0 100px; }
@@ -284,6 +297,7 @@ details[open] summary::after { content: "−"; }
   .form-grid { grid-template-columns: 1fr; }
   .floating-contact { bottom: 20px; right: 20px; }
   .to-top { bottom: 20px; left: 20px; width: 40px; height: 40px; }
+  .brand-quote { padding: 100px 0; }
   .contacts-grid { padding-bottom: 60px; }
   .search-filter-box { flex-direction: column; align-items: center; }
   .cart-modal .modal-content { height: 100%; max-height: 100%; border-radius: 0; display: flex; flex-direction: column; justify-content: space-between; }

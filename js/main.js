@@ -145,7 +145,7 @@ function renderRecentlyViewed() {
     if (!p) return '';
     return `
       <div class="recently-item" onclick="goToProductPage('${p.id}')">
-        <img src="${p.images[0]}" class="recently-img" alt="Подарок девушке, маме на Новый год - ${escapeHtml(p.name)}" title="${escapeHtml(p.description)}" loading="lazy">
+        <img src="${p.images[0]}" class="recently-img" alt="Подарок девушке, маме на Новый год - ${escapeHtml(p.name)}" title="${escapeHtml(p.description)}" loading="lazy" decoding="async">
         <div class="recently-name">${p.name}</div>
         <div class="recently-price">${p.price}</div>
       </div>`;
@@ -205,7 +205,7 @@ function renderProductsToGrid(list) {
         ${p.badge ? `<div class="product-badge">${p.badge}</div>` : ''}
         <button class="wishlist-btn ${isFav ? 'active' : ''}" data-id="${p.id}" onclick="toggleWishlist(event, '${p.id}')"><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></button>
 
-        <img src="${p.images[0]}" id="img-${index}" alt="Подарок на Новый год, девушке, маме - ${escapeHtml(p.name)}" title="${escapeHtml(p.description)}" loading="lazy">
+        <img src="${p.images[0]}" id="img-${index}" alt="Подарок на Новый год, девушке, маме - ${escapeHtml(p.name)}" title="${escapeHtml(p.description)}" loading="lazy" decoding="async">
 
         ${navArrows}
         <div class="product-action">Заказать</div>
@@ -289,7 +289,7 @@ function openModal(id, updateUrl = true) {
   const thumbs = document.getElementById('modalThumbs');
   if (p.images.length > 1) {
     thumbs.style.display = 'flex';
-    thumbs.innerHTML = p.images.map((img, idx) => `<img src="${img}" onclick="changeMainImage(${idx})" class="${idx === 0 ? 'active' : ''}" alt="${escapeHtml(p.name)} - превью ${idx + 1}">`).join('');
+    thumbs.innerHTML = p.images.map((img, idx) => `<img src="${img}" onclick="changeMainImage(${idx})" class="${idx === 0 ? 'active' : ''}" alt="${escapeHtml(p.name)} - превью ${idx + 1}" loading="lazy" decoding="async">`).join('');
     document.getElementById('modalPrevBtn').style.display = 'flex';
     document.getElementById('modalNextBtn').style.display = 'flex';
   } else {
@@ -313,7 +313,7 @@ function openModal(id, updateUrl = true) {
     document.getElementById('relatedProductsBlock').style.display = 'block';
     relatedGrid.innerHTML = related.map(r => `
       <div class="related-item" onclick="switchProductInModal('${r.id}')">
-        <img src="${r.images[0]}" class="related-img" alt="${escapeHtml(r.name)}" title="${escapeHtml(r.description)}">
+        <img src="${r.images[0]}" class="related-img" alt="${escapeHtml(r.name)}" title="${escapeHtml(r.description)}" loading="lazy" decoding="async">
         <div><div class="related-name">${r.name}</div><div class="related-price">${r.price}</div></div>
       </div>
     `).join('');
@@ -403,7 +403,7 @@ window.addEventListener('scroll', () => {
   const winScroll = document.body.scrollTop || document.documentElement.scrollTop;
   const height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
   scrollProgress.style.width = (winScroll / height) * 100 + "%";
-});
+}, { passive: true });
 
 toTop.addEventListener('click', () => window.scrollTo({ top: 0, behavior: 'smooth' }));
 

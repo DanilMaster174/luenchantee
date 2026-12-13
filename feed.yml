@@ -1,0 +1,306 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE yml_catalog SYSTEM "shops.dtd">
+<yml_catalog date="2026-12-13">
+  <shop>
+    <name>Lu Enchantée</name>
+    <company>Lu Enchantée</company>
+    <url>https://luenchantee.ru</url>
+    <currencies><currency id="RUB" rate="1"/></currencies>
+    <categories>
+    <category id="1">Колье и цепи</category>
+    <category id="2">Кольца</category>
+    <category id="3">Браслеты</category>
+    <category id="4">Аксессуары</category>
+    </categories>
+    <offers>
+    <offer id="LU-Z1" available="true">
+      <url>https://luenchantee.ru/product/kole-sotuar-temnyy-grafit/</url>
+      <price>6290</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://luenchantee.ru/images/z1.webp</picture>
+      <picture>https://luenchantee.ru/images/z2.webp</picture>
+      <name>Колье-сотуар &quot;Тёмный графит&quot;</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Элегантное длинное колье-сотуар в глубоком графитовом оттенке. Многослойная структура создает идеальный объем и визуально вытягивает силуэт, делая его изящным. Идеально подойдет для ношения с базовыми водолазками, платьями с открытым декольте или строгими жакетами. Универсальный аксессуар, который легко впишется как в повседневный, так и в вечерний образ.</description>
+      <param name="Материал">Многослойное · тёмный металл</param>
+    </offer>
+    <offer id="LU-AS1" available="true">
+      <url>https://luenchantee.ru/product/kole-transformer-barokko-cvetok/</url>
+      <price>19900</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://luenchantee.ru/images/as1.webp</picture>
+      <picture>https://luenchantee.ru/images/as2.webp</picture>
+      <picture>https://luenchantee.ru/images/as3.webp</picture>
+      <picture>https://luenchantee.ru/images/as4.webp</picture>
+      <picture>https://luenchantee.ru/images/as6.webp</picture>
+      <name>Колье-трансформер из черного барочного жемчуга &quot;Цветок&quot;</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Эффектное удлиненное колье из крупного темного жемчуга с глубоким перламутровым отливом. Длина колье 90 см. Каждая жемчужина обладает уникальной, живой барочной формой и переливается благородными оттенками графита, бронзы, баклажана и темно-зеленого («павлиний» блеск). Главный акцент украшения — крупный фигурный замок в золотистом оттенке, выполненный в форме цветка и инкрустированный разноцветными кристаллами и белым паве. Дополняют композицию изящные разделительные бусины с камнями, расставляющие деликатные блики по всей длине нити. КАК НОСИТЬ: Благодаря впечатляющей длине колье легко адаптируется под любой образ: • В один длинный ряд — для визуального вытягивания силуэта с платьями, жакетами или базовыми водолазками. • В два оборота — как многослойное ожерелье под воротник или открытое декольте. • С акцентом на замок — застежку-цветок можно расположить сбоку или спереди в качестве самостоятельной броши-подвески. ХАРАКТЕРИСТИКИ: • Вставка: натуральный жемчуг (форма барокко), ювелирные кристаллы / фианиты • Цвет жемчуга: черный / темно-графитовый с радужным отливом • Фурнитура: ювелирный сплав со стойким золотистым покрытием • Особенности: удлиненная нить (1 или 2 ряда), декоративный акцентный замок • Упаковка: фирменный подарочный футляр</description>
+      <param name="Камень">Чёрный барочный жемчуг</param>
+      <param name="Материал">Черный жемчуг · кристаллы · золотистая фурнитура</param>
+    </offer>
+    <offer id="LU-Q1" available="true">
+      <url>https://luenchantee.ru/product/komplekt-s-ammonitom/</url>
+      <price>13400</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://luenchantee.ru/images/q1.jpg</picture>
+      <picture>https://luenchantee.ru/images/q2.jpg</picture>
+      <picture>https://luenchantee.ru/images/q3.jpg</picture>
+      <picture>https://luenchantee.ru/images/q4.jpg</picture>
+      <picture>https://luenchantee.ru/images/q5.jpg</picture>
+      <picture>https://luenchantee.ru/images/q6.jpg</picture>
+      <picture>https://luenchantee.ru/images/q7.jpg</picture>
+      <name>Комплект с аммонитом</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Уникальный комплект украшений, главным акцентом которого является окаменелый аммонит — древний символ гармонии и бесконечности. Каждый аммонит имеет неповторимый природный узор и спиралевидную форму, что делает этот комплект по-настоящему эксклюзивным. Комплект станет изюминкой вашего образа и отличным поводом для гордости в коллекции редких украшений.</description>
+      <param name="Камень">Аммонит</param>
+      <param name="Материал">Натуральный аммонит · металлическая фурнитура</param>
+    </offer>
+    <offer id="LU-W1" available="true">
+      <url>https://luenchantee.ru/product/kolco-s-korundom/</url>
+      <price>6290</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://luenchantee.ru/images/w1.jpg</picture>
+      <picture>https://luenchantee.ru/images/w2.jpg</picture>
+      <picture>https://luenchantee.ru/images/w3.jpg</picture>
+      <picture>https://luenchantee.ru/images/w4.jpg</picture>
+      <name>Кольцо с необработанным корундом</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Дерзкое коктейльное кольцо, в центре которого сияет крупный необработанный корунд (рубин). Природная, первозданная форма камня придает украшению характер и невероятную энергетику. Идеальный выбор для тех, кто ценит индивидуальность и натуральную красоту минералов в современном дизайне.</description>
+      <param name="Камень">Корунд (рубин)</param>
+      <param name="Материал">Натуральный рубин</param>
+    </offer>
+    <offer id="LU-E1" available="true">
+      <url>https://luenchantee.ru/product/kolco-malahit/</url>
+      <price>7350</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://luenchantee.ru/images/e1.jpg</picture>
+      <picture>https://luenchantee.ru/images/e2.jpg</picture>
+      <picture>https://luenchantee.ru/images/e3.jpg</picture>
+      <picture>https://luenchantee.ru/images/e4.jpg</picture>
+      <picture>https://luenchantee.ru/images/e5.jpg</picture>
+      <name>Кольцо &quot;Улыбающийся малахит&quot;</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Яркое и фактурное кольцо, в центре которого расположился крупный природный кристалл необработанного малахита. Глубокий зеленый цвет камня с его уникальными узорами завораживает взгляд. Металлическая оправа аккуратно подчеркивает естественную красоту минерала, не перегружая композицию. Такое кольцо неизменно притягивает внимание и добавляет образу нотку загадочности.</description>
+      <param name="Камень">Малахит</param>
+      <param name="Материал">Натуральный малахит · металл</param>
+    </offer>
+    <offer id="LU-R1" available="true">
+      <url>https://luenchantee.ru/product/kole-transformer-mayorka/</url>
+      <price>9890</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://luenchantee.ru/images/r1.jpg</picture>
+      <name>Колье-трансформер с жемчугом Майорка</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Многослойное колье-трансформер, которое позволяет менять его длину и способ ношения за пару секунд. Элегантный жемчуг Майорка мягко переливается на свету, а изящная подвеска в форме морской звезды придает украшению морской, романтичный характер. Украшение, которое идеально подходит как для романтического ужина, так и для повседневного образа.</description>
+      <param name="Камень">Жемчуг Майорка</param>
+      <param name="Материал">Жемчуг Майорка · подвеска &quot;Морская звезда&quot;</param>
+    </offer>
+    <offer id="LU-K1" available="true">
+      <url>https://luenchantee.ru/product/kole-zhgut-s-kristallami/</url>
+      <price>6490</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://luenchantee.ru/images/K1.jpg</picture>
+      <picture>https://luenchantee.ru/images/K2.jpg</picture>
+      <picture>https://luenchantee.ru/images/K3.jpg</picture>
+      <picture>https://luenchantee.ru/images/K4.jpg</picture>
+      <name>Колье-жгут с кристаллами</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Эффектное колье-жгут серебристого оттенка с мерцающими кристаллами. Плотное плетение создает роскошный объем, а рассыпанные по всей длине кристаллы ловят свет и создают праздничное настроение. Этот аксессуар создан для особых выходов и вечерних образов — он гарантированно станет центром вашего наряда.</description>
+      <param name="Материал">Жгут · кристаллы</param>
+    </offer>
+    <offer id="LU-B1" available="true">
+      <url>https://luenchantee.ru/product/braslet-transformer-izumrud-morskoy-briz/</url>
+      <price>5990</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://luenchantee.ru/images/brasslet1.jpg</picture>
+      <picture>https://luenchantee.ru/images/brasslet2.jpg</picture>
+      <name>Браслет-трансформер &quot;Изумрудный сад&quot; / &quot;Морской бриз&quot;</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Уникальный браслет-трансформер. При соединении двух браслетов получается полноценное колье! Доступно два варианта: 1. &quot;Изумрудный сад&quot; (на первом фото) — свежие, насыщенные цвета природы. 2. &quot;Морской бриз&quot; (на втором фото) — прохладные и нежные оттенки. Вы можете носить их по отдельности на запястьях или соединить в одно изящное украшение на шею.</description>
+      <param name="Камень">Натуральные камни</param>
+      <param name="Материал">Натуральные камни</param>
+    </offer>
+    <offer id="LU-KZ1" available="true">
+      <url>https://luenchantee.ru/product/cep-kubinskoe-pletenie/</url>
+      <price>9600</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://luenchantee.ru/images/Kz1.jpg</picture>
+      <picture>https://luenchantee.ru/images/Kz2.jpg</picture>
+      <name>Цепь &quot;Кубинское плетение&quot;</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Стильная и увесистая цепь с классическим кубинским плетением. Комбинированная структура с овальными звеньями придает ей благородный и современный вид. Этот стейтмент-аксессуар отлично смотрится как самостоятельное украшение, так и в сочетании с объемными кулонами. Для тех, кто любит смелые и уверенные образы.</description>
+      <param name="Материал">Металл</param>
+    </offer>
+    <offer id="LU-OK1" available="true">
+      <url>https://luenchantee.ru/product/kole-old-money/</url>
+      <price>4400</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://luenchantee.ru/images/OK1.jpg</picture>
+      <picture>https://luenchantee.ru/images/OK2.jpg</picture>
+      <picture>https://luenchantee.ru/images/OK3.jpg</picture>
+      <picture>https://luenchantee.ru/images/OK4.jpg</picture>
+      <name>Жемчужное колье &quot;Old Money&quot;</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Колье в эстетике &quot;Old Money&quot; — воплощение тихой роскоши и элегантности. Крупные жемчужные бусины молочного оттенка выложены в виде красивого градиента. Идеально сочетается с белыми рубашками, кашемировыми кардиганами и классическими платьями. Легкое, но при этом визуально дорогое украшение на каждый день.</description>
+      <param name="Материал">Акрил · молочный перламутр</param>
+    </offer>
+    <offer id="LU-KY1" available="true">
+      <url>https://luenchantee.ru/product/kulon-belyy-kvarc/</url>
+      <price>6290</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://luenchantee.ru/images/Ky1.jpg</picture>
+      <picture>https://luenchantee.ru/images/Ky2.jpg</picture>
+      <picture>https://luenchantee.ru/images/Ky3.jpg</picture>
+      <picture>https://luenchantee.ru/images/Ky4.jpg</picture>
+      <picture>https://luenchantee.ru/images/Ky5.jpg</picture>
+      <name>Кулон &quot;Белый кварц&quot;</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Минималистичный и утонченный кулон с натуральным молочным кварцем. Камень чистого белого оттенка обладает нежной, матовой текстурой и словно светится изнутри. Тонкая и прочная цепочка плетения «снейк» (змейка) элегантно лежит на шее, делая этот кулон идеальным выбором для повседневной носки.</description>
+      <param name="Камень">Белый кварц</param>
+      <param name="Материал">Натуральный кварц · цепочка снейк</param>
+    </offer>
+    <offer id="LU-B3" available="true">
+      <url>https://luenchantee.ru/product/braslet-pruzhina/</url>
+      <price>5300</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>3</categoryId>
+      <picture>https://luenchantee.ru/images/B1.jpg</picture>
+      <picture>https://luenchantee.ru/images/B2.jpg</picture>
+      <picture>https://luenchantee.ru/images/B3.jpg</picture>
+      <picture>https://luenchantee.ru/images/B4.jpg</picture>
+      <name>Браслет-пружина &quot;Природная гармония&quot;</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Гибкий и удобный браслет на мемори-проволоке с многослойной структурой из натуральных камней. Благодаря пружинящей основе, браслет легко надевается и комфортно сидит на руке любого размера. Натуральные камни подобраны в гармоничной цветовой гамме, что делает этот браслет универсальным акцентом в вашем образе.</description>
+      <param name="Камень">Натуральные камни</param>
+      <param name="Материал">Натуральные камни · мемори-проволока</param>
+    </offer>
+    <offer id="LU-D1" available="true">
+      <url>https://luenchantee.ru/product/narukavnik-serebryanyy-shik/</url>
+      <price>5000</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>4</categoryId>
+      <picture>https://luenchantee.ru/images/D2.jpg</picture>
+      <picture>https://luenchantee.ru/images/D5.jpg</picture>
+      <name>Ажурный нарукавник &quot;Серебряный шик&quot;</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Роскошный ажурный нарукавник, созданный вручную из тонких металлических нитей. Серебристое плетение красиво облегает руку, создавая эффект драгоценной кольчуги. Это смелый и элегантный аксессуар, который идеально подойдет для вечернего платья или фотосессии, добавляя образу нотку фэнтези и высокой моды.</description>
+      <param name="Материал">Плетение</param>
+    </offer>
+    <offer id="LU-M1" available="true">
+      <url>https://luenchantee.ru/product/busy-mayorka/</url>
+      <price>8990</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://luenchantee.ru/images/M2.jpg</picture>
+      <picture>https://luenchantee.ru/images/M1.jpg</picture>
+      <picture>https://luenchantee.ru/images/M3.jpg</picture>
+      <name>Бусы &quot;Майорка&quot;</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Элегантные бусы из мелкой жемчужной имитации Майорка (высококачественного перламутрового сплава). Аккуратные бусины одинакового размера создают классический и строгий образ. Оснащены удобным и надежным магнитным замком, что делает процесс надевания быстрым и комфортным. Отличный выбор для делового стиля и повседневной элегантности.</description>
+      <param name="Камень">Майорка</param>
+      <param name="Материал">Мелкая майорка · магнитный замок</param>
+    </offer>
+    <offer id="LU-D2" available="true">
+      <url>https://luenchantee.ru/product/narukavnik-vintazh/</url>
+      <price>5000</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>4</categoryId>
+      <picture>https://luenchantee.ru/images/D1.jpg</picture>
+      <picture>https://luenchantee.ru/images/D3.jpg</picture>
+      <name>Ажурный нарукавник &quot;Винтаж&quot;</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Изысканный нарукавник в винтажном стиле, выполненный из тонких металлических нитей с эффектом античного золота. Плетение выглядит как старинное кружево, придавая вашему образу загадочности и благородства. Прекрасно дополнит как тематический наряд, так и современный образ, добавив в него акцент ручной работы.</description>
+      <param name="Материал">Плетение</param>
+    </offer>
+    <offer id="LU-A17" available="true">
+      <url>https://luenchantee.ru/product/brosh-zhemchuzhnyy-cvetok/</url>
+      <price>3500</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>4</categoryId>
+      <picture>https://luenchantee.ru/images/A17.webp</picture>
+      <name>Брошь на магните «Жемчужный цветок»</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Изящная объемная брошь в виде распустившегося цветка станет главным акцентом в вашем образе. Рельефные лепестки покрыты нежной перламутрово-белой эмалью с тонкой золотистой окантовкой, которая придает украшению благородное сияние. В центре композиции расположена крупная жемчужина в окружении сверкающих ограненных кристаллов, красиво переливающихся при любом освещении. Главное преимущество аксессуара — надежное магнитное крепление. Оно позволяет фиксировать брошь на любых, даже самых деликатных тканях (шелке, шифоне, тонком трикотаже или кашемире), не оставляя проколов и затяжек. Преимущества: • Бережная фиксация. Крепится на магнит и не портит одежду. • Универсальный дизайн. Гармонично дополнит деловой жакет, вечернее платье, легкую блузу, палантин или шляпку. • Эффектный декор. Сочетание перламутровой эмали, жемчуга и ограненных кристаллов освежает любой образ. • Отличный подарок. Станет прекрасным презентом маме, подруге, сестре или коллеге на Новый год, 8 Марта, день рождения.</description>
+      <param name="Камень">Жемчуг</param>
+      <param name="Материал">Перламутровая эмаль · жемчуг · кристаллы</param>
+    </offer>
+    <offer id="LU-B17" available="true">
+      <url>https://luenchantee.ru/product/kole-sotuar-podveska-barokko/</url>
+      <price>5300</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://luenchantee.ru/images/B17.webp</picture>
+      <name>Жемчужное колье-сотуар с отстегивающейся подвеской барокко</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Эффектное удлиненное колье из крупного разноцветного жемчуга станет центральным акцентом вашего образа. Благородное сочетание оттенков от классического молочного и нежно-персикового до золотистого, бронзового и глубокого графитового позволяет легко комбинировать украшение с одеждой в любой цветовой гамме. Главный акцент модели — массивный круглый замок-карабин, инкрустированный сияющими фианитами, и съемная подвеска с крупной барочной жемчужиной неправильной формы. Такое крепление позволяет носить подвеску спереди как элегантный кулон или использовать декоративный замок как самостоятельную деталь. Особенности модели: • Палитра оттенков: гармоничный микс белого, пудрового, золотого, шоколадного и темно-серого жемчуга с мягким перламутровым блеском. • Акцентная фурнитура: замок-кольцо под серебро с дорожкой из мелких кристаллов надежно фиксирует украшение и придает ему современный вид. • Универсальность: удлиненная форма визуально вытягивает силуэт и отлично смотрится как с базовыми однотонными водолазками или жакетами, так и с вечерними платьями.</description>
+      <param name="Камень">Барочный жемчуг</param>
+      <param name="Материал">Разноцветный жемчуг · фианиты</param>
+    </offer>
+    <offer id="LU-C17" available="true">
+      <url>https://luenchantee.ru/product/kole-matovyy-kulon/</url>
+      <price>6200</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://luenchantee.ru/images/C17.webp</picture>
+      <name>Колье с фактурным матовым кулоном на цепочке-снейк</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Минималистичное акцентное колье, вдохновленное природными текстурами морского льда и матового стекла. Вытянутый кулон с мягким рельефом и плавными, словно обточенными водой гранями, эффектно контрастирует с гладкой металлической основой. • Уникальный дизайн. Органическая форма подвески с легким эффектом полупрозрачности мягко рассеивает свет и притягивает взгляд. • Лаконичная база. Тонкий круглый шнур-снейк (змейка) с благородным стальным блеском комфортно ложится по линии шеи и не перегружает образ. Украшение идеально дополнит как базовую белую футболку или объемный свитер, так и строгий жакет или вечернее платье с открытым декольте. Характеристики: • Цвет: матовый белый / серебристый • Тип плетения цепочки: снейк (snake) • Стиль: минимализм, природная эстетика, современный кэжуал.</description>
+      <param name="Материал">Матовый кулон · цепочка-снейк</param>
+    </offer>
+    <offer id="LU-E17" available="true">
+      <url>https://luenchantee.ru/product/kokteylnoe-kolco-zhemchuzhina/</url>
+      <price>4400</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>2</categoryId>
+      <picture>https://luenchantee.ru/images/E17.webp</picture>
+      <name>Эффектное коктейльное кольцо с крупной жемчужиной (универсальный размер)</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Роскошное массивное кольцо с крупной жемчужиной в фактурной оправе под золото. Смотрится дорого, стильно и благородно — настоящий акцентный аксессуар в духе винтажной классики и морской эстетики. • Дизайн: Крупная жемчужина с красивым перламутровым блеском расположена в рельефной оправе, напоминающей раковину или расплавленный металл. • Размер: Универсальный (основа-стрейч на эластичной вставке), благодаря чему кольцо комфортно садится на любой размер. Идеально дополнит как вечерний образ, так и базовый гардероб (белую рубашку, пиджак или кашемировый свитер).</description>
+      <param name="Камень">Жемчужина</param>
+      <param name="Материал">Жемчужина · фактурная оправа</param>
+    </offer>
+    <offer id="LU-SR1" available="true">
+      <url>https://luenchantee.ru/product/kole-serdce-s-rozoy/</url>
+      <price>6290</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://luenchantee.ru/images/aq1.webp</picture>
+      <picture>https://luenchantee.ru/images/aq2.webp</picture>
+      <picture>https://luenchantee.ru/images/aq3.webp</picture>
+      <picture>https://luenchantee.ru/images/aq4.webp</picture>
+      <name>Колье с подвеской «Сердце с розой»</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Романтичное колье, в котором классическая форма сердца соединяется с утончённым цветочным акцентом. В центре золотистого контура на нежно-розовой эмали распускается бутон розы, инкрустированный сияющими кристаллами. Трансформер 2 в 1: подвеска отстёгивается. Носите кулон на базовой цепочке, заменяйте её на шнурок, дополняйте подвеской браслет или носите изящную цепочку с фигурным плетением как самостоятельное украшение. Одно колье — несколько образов. Тёплый золотистый оттенок металла, глянцевая розовая вставка и деликатный блеск кристаллов делают колье универсальным: оно легко впишется в повседневный образ с рубашкой или свитером и дополнит вечернее платье. Идея для подарка: символичный дизайн делает колье прекрасным выбором на Новый год, День рождения, 8 Марта, День святого Валентина или без особого повода. Характеристики: • Длина цепи: 46 см • Подвеска: съёмная • Материал: металл с золотистым покрытием, эмаль, кристаллы</description>
+      <param name="Материал">Металл с золотистым покрытием · розовая эмаль · кристаллы</param>
+    </offer>
+    <offer id="LU-AM1" available="true">
+      <url>https://luenchantee.ru/product/kole-s-ametistom/</url>
+      <price>5390</price>
+      <currencyId>RUB</currencyId>
+      <categoryId>1</categoryId>
+      <picture>https://luenchantee.ru/images/qw1.webp</picture>
+      <picture>https://luenchantee.ru/images/qw2.webp</picture>
+      <picture>https://luenchantee.ru/images/qw3.webp</picture>
+      <picture>https://luenchantee.ru/images/qw4.webp</picture>
+      <picture>https://luenchantee.ru/images/qw5.webp</picture>
+      <name>Колье с натуральным аметистом</name>
+      <vendor>Lu Enchantée</vendor>
+      <description>Эффектное акцентное колье, в котором природная эстетика встречается с актуальным дизайном. Центральный элемент украшения — крупный необработанный кристалл натурального аметиста насыщенного сиренево-фиолетового оттенка. Его естественная фактура уникальна: второго такого камня в природе не существует. Кристалл дополнен выразительной цепью с крупными фактурными звеньями серебристого оттенка. Звенья мягко переливаются на свету и подчёркивают глубину цвета минерала. С чем носить: сочетание крупной цепи и «дикого» минерала легко вписывается и в базовый повседневный гардероб (с белой рубашкой, свитером или футболкой), и в вечерние образы. Это украшение-акцент: ему не нужна поддержка других деталей. Идея для подарка: аметист традиционно считается камнем гармонии, спокойствия и вдохновения. Колье с натуральным камнем — запоминающийся подарок женщине, которая ценит элитную бижутерию с характером. Характеристики: • Длина цепи: 45 см • Центральный элемент: натуральный необработанный аметист • Материал цепи: металл серебристого оттенка</description>
+      <param name="Камень">Аметист</param>
+      <param name="Материал">Натуральный необработанный аметист · металл серебристого оттенка</param>
+    </offer>
+    </offers>
+  </shop>
+</yml_catalog>

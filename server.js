@@ -13,6 +13,7 @@ const MIME = {
   '.js': 'text/javascript; charset=utf-8',
   '.json': 'application/json; charset=utf-8',
   '.xml': 'application/xml; charset=utf-8',
+  '.yml': 'text/yaml; charset=utf-8',
   '.txt': 'text/plain; charset=utf-8',
   '.webp': 'image/webp',
   '.jpg': 'image/jpeg',
@@ -21,6 +22,14 @@ const MIME = {
   '.svg': 'image/svg+xml',
   '.ico': 'image/x-icon'
 };
+
+// Кеширование статики: картинки/CSS/JS — надолго, HTML — без кеша для актуальности
+const IMMUTABLE = ['image/webp', 'image/jpeg', 'image/png', 'image/svg+xml', 'text/css', 'text/javascript'];
+function cacheHeader(mime) {
+  if (IMMUTABLE.indexOf(mime) !== -1) return 'public, max-age=31536000, immutable';
+  if (mime.indexOf('text/html') !== -1) return 'no-cache';
+  return 'public, max-age=3600';
+}
 
 http.createServer((req, res) => {
   let urlPath = decodeURIComponent(req.url.split('?')[0]);
@@ -40,8 +49,11 @@ http.createServer((req, res) => {
         res.writeHead(404, { 'Content-Type': 'text/plain; charset=utf-8' });
         return res.end('404 Not Found');
       }
+      const mime = MIME[path.extname(filePath).toLowerCase()] || 'application/octet-stream';
       res.writeHead(200, {
-        'Content-Type': MIME[path.extname(filePath).toLowerCase()] || 'application/octet-stream'
+        'Content-Type': mime,
+        'Cache-Control': cacheHeader(mime),
+        'X-Content-Type-Options': 'nosniff'
       });
       res.end(data);
     });
